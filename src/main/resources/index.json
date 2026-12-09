@@ -13,7 +13,7 @@
   },
   {
     "groupId": "dev.inmo",
-    "repo": "https://repo.maven.apache.org/maven2"
+    "repo": "https://nexus.inmo.dev/repository/maven-releases/"
   },
   {
     "groupId": "io.github.mpetuska",
